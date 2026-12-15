@@ -1,0 +1,106 @@
+{
+  "schema_version": "2.2",
+  "item_ref": "prj_6986a01bb8c951d765875336eec9d319",
+  "report_date": "2026-12-14",
+  "hashes_generated_at": "2026-12-15T22:30:25.994Z",
+  "project_enforcement_status": "taken_down_at_export",
+  "project": {
+    "category": null,
+    "subcategory": null,
+    "template": null,
+    "runtime": null
+  },
+  "signals": [
+    {
+      "signal_ref": "sig_01b532f616bc9129a88cd03cadcd076a",
+      "source": "automated_flag",
+      "category": "content",
+      "platform_status": "open",
+      "threat_classification": "malicious_proxy",
+      "verification_status": "confirmed",
+      "activity_status": "blocked",
+      "score": 28
+    }
+  ],
+  "project_file_hashes": {
+    "algorithm": "sha256",
+    "file_count": 12,
+    "files": [
+      {
+        "file_ref": "file_5f83ec88dc834d372dec9fe45ae8321b",
+        "size_bytes": 1281,
+        "sha256": "ff03c500e2a2baef9533e97dc5a4c468f68dabb6c4d6e747f0ff40b2d2455d08"
+      },
+      {
+        "file_ref": "file_64b6f316c2b00c0cff386d25dd7c7bcc",
+        "size_bytes": 4788,
+        "sha256": "e7c5afcdb68c5225eb37402a46b1034f8c5380d8ceaa38afb077083466df9573"
+      },
+      {
+        "file_ref": "file_67d2724724389d620e934463a3938248",
+        "size_bytes": 3221,
+        "sha256": "b465390820bd42728630efef184be11b691ac29271aa9159c72213df4fb788b6"
+      },
+      {
+        "file_ref": "file_71216c17c36df0300631811286972778",
+        "size_bytes": 1238,
+        "sha256": "13024c76107e0cd9e6a2ffa29fc6fb71aab1b6e5ada6c5fe8323cfe18878c8a3"
+      },
+      {
+        "file_ref": "file_8d8dc223df68e2f3c154868f9613938c",
+        "size_bytes": 2624,
+        "sha256": "f664b9ffdc472e8e65816c01b48eaab225c6b88ec3e5738f8432568d3f267c31"
+      },
+      {
+        "file_ref": "file_8e798643b186d2ea10a8281afaad98e0",
+        "size_bytes": 210,
+        "sha256": "6bb6c656b1f873f32e7d9be2b0a6a63a84a68dc042cc107b82aa9cb8097918c2"
+      },
+      {
+        "file_ref": "file_8e8311b1c7de4f4cab257c7512378551",
+        "size_bytes": 12211,
+        "sha256": "68c625874484dac2d3f83aa060d02c6979e5e376b646c416e2a823e7fb25c35b"
+      },
+      {
+        "file_ref": "file_9d1b9cb81bb19b021ed81d71fc4c1e68",
+        "size_bytes": 1559,
+        "sha256": "9a736db691efa28f9719fd33be6080564264addf45162535eae2a78ca62cd199"
+      },
+      {
+        "file_ref": "file_a8388412cea1542775c9bf75c3301525",
+        "size_bytes": 15976,
+        "sha256": "f44501d41c949c9989ce157a8d2ed6fb0580c2a8277a8a736d86e843f22eaae8"
+      },
+      {
+        "file_ref": "file_b211f6d3ba687e1ec24353db09e0681e",
+        "size_bytes": 325,
+        "sha256": "e46ca683b852b84ca0ceb081b493d05aff61ff935a5ac112ab55b9d3cfb681ab"
+      },
+      {
+        "file_ref": "file_f63014d41eafc32375be51ce7ce959ad",
+        "size_bytes": 4239,
+        "sha256": "3a2edad24dae6eef5d82ba4cffccebcdb24f70c4bd19dfc68f402fb6d8cfa54a"
+      },
+      {
+        "file_ref": "file_f972d03d53721252a725cf0721350032",
+        "size_bytes": 35149,
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      }
+    ],
+    "excluded": [
+      "database and log files",
+      "hidden platform-managed directories",
+      "installed dependencies",
+      "known credential locations and key files",
+      "secret environment files",
+      "symlinks"
+    ]
+  },
+  "limitations": [
+    "The report or flag is a signal; review statuses are staff assessments, not independent proof of malicious activity.",
+    "This private export contains project file references, sizes, and hashes only; project file contents are not published.",
+    "Project file names are replaced by keyed opaque references.",
+    "Environment-secret files, hidden platform-managed folders, installed dependencies, and symlinks are excluded from the file hash list.",
+    "Repository access is limited to its authorized collaborators. Copies previously made while the repository was public may remain outside GitHub's control."
+  ]
+}
